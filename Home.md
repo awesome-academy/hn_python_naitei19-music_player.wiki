@@ -1,9 +1,9 @@
 ## Music player
 
 ### Members
-Nguyễn Thành Trung D
-Lê Hữu Toàn
-Trần Minh Quân B
+- Nguyễn Thành Trung D
+- Lê Hữu Toàn
+- Trần Minh Quân B
 
 ### Requirement
 
